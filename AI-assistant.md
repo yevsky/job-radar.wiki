@@ -1,5 +1,3 @@
-# AI assistant
-
 The **AI assistant** page (`/assistant`) is a chat that can work with the user's own data: read the profile, CVs and applications, search the web, analyse offers, and propose changes. It uses **tool calling**: the model asks the app to run a tool, the app runs it and sends the result back, and the model answers with that.
 
 **The assistant never changes anything by itself.** A tool that writes becomes a *pending action* that the user must confirm.
