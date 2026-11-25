@@ -2,8 +2,6 @@
 
 JobRadar is a full-stack web application for people looking for a job. It finds job offers on the web, keeps the ones you want, tracks every application from "saved" to the final answer, and uses an AI module to read postings and CVs and to tell you how well you match an offer.
 
-It is developed as an engineering thesis project at Wrocław University of Science and Technology. The thesis document itself is not part of the repository.
-
 ## What the app does
 
 | Area | What you can do |
