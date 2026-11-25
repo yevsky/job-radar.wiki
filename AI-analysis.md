@@ -1,5 +1,3 @@
-# AI analysis
-
 The AI module reads job postings and CVs, writes summaries, and scores how well a user matches an offer. Its main rule: **the model reads, code decides.** The model extracts facts from text; anything that must be exact or repeatable (scores, which skills match, years of experience) is computed by code.
 
 ## What the AI does in the app
