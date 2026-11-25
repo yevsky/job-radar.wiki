@@ -1,5 +1,3 @@
-# Authentication and roles
-
 JobRadar uses short-lived **JWT access tokens** plus a long-lived **refresh token in an HttpOnly cookie**, so a user stays logged in on one browser for up to 30 days after their last visit without the app ever storing their password.
 
 ## Registering and logging in
