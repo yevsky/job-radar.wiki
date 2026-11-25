@@ -1,5 +1,3 @@
-# Job offers and import
-
 A job offer in JobRadar is either **public** (everyone sees it on the Job board) or **private** (only the user who added it sees it). The difference is one column: `job_offers.owner_id` is `NULL` for public offers and the user's id for private ones.
 
 ## Where offers come from
