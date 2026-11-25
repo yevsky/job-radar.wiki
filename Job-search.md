@@ -1,5 +1,3 @@
-# Job search
-
 **Find jobs** (`/search`) searches job boards on the web. The form is prefilled from the user's profile, every field can be changed, and the results are **not stored**: a result becomes an offer only when the user saves it.
 
 ## The search form
