@@ -1,5 +1,3 @@
-# Getting started
-
 This page takes you from a fresh clone to a running app. The commands are written for Windows PowerShell, which the project is developed on; they work the same in a Linux or macOS shell.
 
 ## Requirements
