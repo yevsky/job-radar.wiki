@@ -1,5 +1,3 @@
-# Architecture
-
 JobRadar AI is a single-page React app that talks to a FastAPI backend over a JSON REST API. The backend keeps everything in PostgreSQL and calls outside services for two things only: searching the web for offers and running AI models.
 
 ```
