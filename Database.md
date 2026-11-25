@@ -1,5 +1,3 @@
-# Database
-
 The app uses **PostgreSQL 17** through SQLAlchemy 2. The schema is managed with **Alembic** migrations in `backend/alembic/versions/`. The full column-by-column description lives in the repository at [`docs/database.md`](https://github.com/yevsky/job-radar-ai/blob/main/docs/database.md); this page is the overview.
 
 ![ER diagram](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/db-schema.png?raw=true)
