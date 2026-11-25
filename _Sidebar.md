@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[JobRadar AI](Home)**
 
 **Start here**
 - [Getting started](Getting-started)
