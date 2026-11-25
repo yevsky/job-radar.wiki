@@ -1,5 +1,3 @@
-# Profile
-
 The profile says **what the user is looking for**. It prefills the search form and is the "candidate" side of every [AI analysis](AI-analysis). It deliberately holds no name or bio (data minimisation); the career snapshot of a CV describes the person instead.
 
 ## What a profile holds
