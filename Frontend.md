@@ -70,6 +70,8 @@ Every page except log in and register is wrapped in `RequireAuth`. The Admin sec
 
 ## Design
 
+![The dashboard in the dark theme](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/15-dashboard-dark.png?raw=true)
+
 - **Two themes**, light ("Lilac": cool violet greys, white cards, violet accent) and dark (near-black sidebar, charcoal cards, pastel accents). They share fonts, sizes, radii and spacing; only colours and shadows change. The choice is remembered in `localStorage`, and the system preference is used the first time.
 - **Fonts:** Inter for text, Plus Jakarta Sans for headings.
 - **Charts** (funnel, weekly bars, admin bars, score ring) are SVG drawn in the components. The funnel colours were checked for colour blindness in both themes, and every mark has a text label.
