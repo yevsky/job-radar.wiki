@@ -2,6 +2,10 @@
 
 JobRadar is a full-stack web application for people looking for a job. It finds job offers on the web, keeps the ones you want, tracks every application from "saved" to the final answer, and uses an AI module to read postings and CVs and to tell you how well you match an offer.
 
+![Dashboard](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/01-dashboard.png?raw=true)
+
+> **About the screenshots in this wiki.** They show a synthetic demo account created with `just seed-demo` (see [Getting started](Getting-started)): the applications, their history and the companies on the Job board are made up, and the CV is a synthetic one written for the demo (`backend/seed/demo-cv.pdf`, "Alex Nowak") that describes no real person. Only the results on Find jobs are real, live search results. The AI features ran on Gemini (`gemini-3.5-flash-lite`).
+
 ## What the app does
 
 | Area | What you can do |
@@ -10,7 +14,8 @@ JobRadar is a full-stack web application for people looking for a job. It finds 
 | **Profile** | Desired position, experience level, preferred cities, employment types and skills |
 | **CVs** | Upload PDF CVs; the AI reads the position, level and skills and writes a career snapshot |
 | **Job search** | Search job boards on the web (Tavily, JSearch) with a form prefilled from your profile |
-| **Job board and My offers** | Browse public offers, add a private offer by hand or by pasting a posting |
+| **Job board** | Browse the offers posted on the site by admins |
+| **My offers** | Everything you track, plus private offers you add by hand or by pasting a posting |
 | **AI analysis** | A 0-100 match score with a full breakdown, matched and missing skills, and a posting summary |
 | **Applications** | A board with eight statuses, history of every change, interviews and a calendar |
 | **Dashboard** | Your pipeline: funnel, week-by-week activity, stale applications, replies |
