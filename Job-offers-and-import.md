@@ -1,3 +1,4 @@
+
 A job offer in JobRadar is either **public** (everyone sees it on the Job board) or **private** (only the user who added it sees it). The difference is one column: `job_offers.owner_id` is `NULL` for public offers and the user's id for private ones.
 
 ## Where offers come from
@@ -13,10 +14,12 @@ All public offers are `posted`. A saved search result keeps the description the 
 
 ## Pages
 
-- **Job board** (`/offers`): public, active offers only, newest first, with filters.
+- **Job board** (`/offers`): the offers posted on the site by admins (imports and the seed offers), active ones only, newest first, with filters.
 - **My offers** (`/my-offers`): every offer the user added, plus every public offer they saved or applied to, each with its application status if it has one. Tabs split them by kind.
 - **Offer details** (`/offers/:id`): the offer, its AI summary, the "How you match" card and a panel to save or track it.
 - **Add offer** (`/offers/new`): a form, or a box to paste a whole posting that the AI turns into the form's fields.
+
+![Job board](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/07-job-board.png?raw=true)
 
 ## Job board filters
 
@@ -31,11 +34,15 @@ All public offers are `posted`. A saved search result keeps the description the 
 
 The response is a page: `items` plus the `total` count, so the frontend can page through results.
 
+![My offers](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/11-my-offers.png?raw=true)
+
 ## Adding an offer by hand
 
 `POST /job-offers` takes the offer fields (`title`, `company_name`, `url` are required; `location`, `experience_level`, `employment_type`, `deadline`, `technologies`, `description` are optional) and creates a private offer. If the user already has an offer with the same link, that offer is returned with **200** instead of a duplicate.
 
 ### Pasting a posting
+
+![Add an offer by pasting a posting](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/10-add-offer.png?raw=true)
 
 `POST /job-offers/parse` takes the pasted `text` (50-20,000 characters) and optionally its `url`. The AI reads it into a **draft** with the same fields. Nothing is saved: the user checks and corrects the fields, then saves with `POST /job-offers`. If the AI fails, the response is **502** and the user can fill the form by hand.
 
