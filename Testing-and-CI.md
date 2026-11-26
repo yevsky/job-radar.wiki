@@ -1,4 +1,4 @@
-The project has over **840 backend tests** (pytest) and about **100 frontend tests** (Vitest). Every push and pull request to `main` runs the same checks in GitHub Actions, and a pre-commit hook runs them locally before each commit.
+The project has over **1,100 backend tests** (pytest, counting parametrized cases) and over **100 frontend tests** (Vitest). Every push and pull request to `main` runs the same checks in GitHub Actions, and a pre-commit hook runs them locally before each commit.
 
 ## Backend tests
 
