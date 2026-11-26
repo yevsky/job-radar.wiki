@@ -1,4 +1,9 @@
+
 The profile says **what the user is looking for**. It prefills the search form and is the "candidate" side of every [AI analysis](AI-analysis). It deliberately holds no name or bio (data minimisation); the career snapshot of a CV describes the person instead.
+
+![Profile with the career snapshot](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/03-profile.png?raw=true)
+
+![What you are looking for](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/04-profile-preferences.png?raw=true)
 
 ## What a profile holds
 
@@ -28,6 +33,8 @@ Each list has its own endpoint so the page can save one section without sending 
 ## Filling the profile from a CV
 
 The **My CVs** page (`/cvs`) lets a user upload up to **10 PDF CVs** (5 MB each), each with a label such as "Backend CV".
+
+![My CVs](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/05-my-cvs.png?raw=true)
 
 1. **Upload** (`POST /resumes`, multipart `file` + `label`). The PDF text is read with `pypdf` in memory; the file itself is not stored.
 2. **Extraction.** The AI reads the position, level, skills, locations, employment types and a short summary into `resumes.extracted`. Work periods are listed with their dates and **code** counts the years of IT experience, then caps the level by them (a CV with one year of work can't come out as `senior`).
