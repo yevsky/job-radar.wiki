@@ -46,6 +46,8 @@ Every prompt has a version (`offer-analysis-v4`, `resume-extract-v3`, `offer-sum
 
 ## The match score (0-100)
 
+![How you match](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/09-offer-match.png?raw=true)
+
 The analysis ("How you match" on the offer page) runs in **two model calls**:
 
 1. **Requirements.** The model lists the posting's requirements, each with a kind (skill, experience, language, education, trait) and whether it's required, and maps skills to the user's skills.
@@ -69,6 +71,8 @@ The same answers always give the same score, and every point can be explained: t
 An analysis needs a profile with at least a desired position or a skill (**422** otherwise). Each run of `POST /job-offers/{id}/analysis` adds a row, so results stay comparable after a prompt change; `GET` returns the newest.
 
 ## Posting summaries
+
+![Offer page with the AI summary](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/08-offer-summary.png?raw=true)
 
 `POST /job-offers/{id}/summary` writes a structured summary of the posting: overview, responsibilities, must have, nice to have, benefits, salary, work mode and missing information. No profile goes into it, so an offer has **one** summary shared by everyone who can see it; running it again replaces it. An offer without a description gets **422**.
 
