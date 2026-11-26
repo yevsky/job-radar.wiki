@@ -59,6 +59,8 @@ just seed
 
 `just seed` imports the demo offers from `backend/seed/job_offers.json` as public (`posted`) offers. Running it again updates them instead of duplicating them.
 
+For screenshots or a presentation, `just seed-demo` also creates a demo account, `demo@jobradar.dev` / `demo12345`, with a filled profile, about 20 applications in every status over the last six weeks, interviews coming up and two private offers. Every date is relative to today, and running it again recreates the account.
+
 ## 4. Run the app
 
 ```powershell
@@ -87,7 +89,7 @@ After that, other users can be promoted from the admin panel.
 
 ## Optional: a local AI model with Ollama
 
-Ollama runs open models on your own machine, so CVs and postings never leave it. Either install the Ollama app, or start it in Docker:
+Ollama runs open models on your own machine, so CVs and postings never leave it. Either install the Ollama app, or start it in Docker (an NVIDIA GPU is used when available):
 
 ```powershell
 docker compose --profile ai up -d ollama
@@ -104,6 +106,7 @@ Then in `backend/.env`: `AI_PROVIDER=ollama`, `AI_MODEL=qwen2.5:3b`. See [AI ana
 | `just run-backend` | `uv run fastapi dev app/main.py` |
 | `just run-frontend` | `npm run dev` in `frontend/` |
 | `just seed` | Load the demo offers |
+| `just seed-demo` | Create the demo account with its history |
 | `just format` | Ruff format and autofix |
 | `just check` | Ruff format check, Ruff lint, mypy, pytest |
 | `just lint`, `just typecheck`, `just test` | One of the checks |
