@@ -1,5 +1,7 @@
 **Find jobs** (`/search`) searches job boards on the web. The form is prefilled from the user's profile, every field can be changed, and the results are **not stored**: a result becomes an offer only when the user saves it.
 
+![Find jobs](https://github.com/yevsky/job-radar-ai/blob/main/docs/img/screenshots/06-find-jobs.png?raw=true)
+
 ## The search form
 
 | Field | Meaning | Used by |
